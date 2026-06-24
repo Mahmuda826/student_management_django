@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+
+{% block title %}
+     Student Management System
+{% endblock %}
+{% block content %}
+
+<div class="min-h-screen flex items-center justify-center bg-gray-400">
+    
+    <div class="bg-white shadow-lg rounded-xl p-10 max-w-8xl max-h-8xl text-center">
+        
+        <h1 class="text-4xl font-bold text-blue-600 mb-4">
+            Student Management System
+        </h1>
+
+        <p class="text-gray-600 text-lg mb-6">
+            Welcome to the Student Management System.
+            This platform helps manage student records efficiently.
+        </p>
+
+        <div class="grid md:grid-cols-3 gap-4 mt-8">
+
+            <div class="bg-blue-50 p-4 rounded-lg">
+                <h3 class="font-semibold text-blue-600">Add Students</h3>
+                <p class="text-sm text-gray-600 mt-2">
+                    Create and store student information.
+                </p>
+            </div>
+
+            <div class="bg-green-50 p-4 rounded-lg">
+                <h3 class="font-semibold text-green-600">Update Records</h3>
+                <p class="text-sm text-gray-600 mt-2">
+                    Edit student details whenever needed.
+                </p>
+            </div>
+
+            <div class="bg-purple-50 p-4 rounded-lg">
+                <h3 class="font-semibold text-purple-600">Manage Data</h3>
+                <p class="text-sm text-gray-600 mt-2">
+                    Organize and maintain student records.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+{% endblock %} 

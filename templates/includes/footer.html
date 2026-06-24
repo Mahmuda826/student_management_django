@@ -1,0 +1,39 @@
+<footer class="bg-blue-600 text-white mt-20">
+    <div class="max-w-6xl mx-auto px-4 py-10">
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+            <!-- About -->
+            <div>
+                <h2 class="text-xl font-bold mb-3">Student Management System</h2>
+                <p class="text-sm text-gray-100">
+                    A simple system to manage students, add new records, and view all student information in one place.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h2 class="text-xl font-bold mb-3">Quick Links</h2>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="{% url 'home' %}" class="hover:text-yellow-300">Home</a></li>
+                    <li><a href="{% url 'add_student' %}" class="hover:text-yellow-300">Add Student</a></li>
+                    <li><a href="{% url 'all_student' %}" class="hover:text-yellow-300">All Students</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h2 class="text-xl font-bold mb-3">Contact</h2>
+                <p class="text-sm">Email: support@studentms.com</p>
+                <p class="text-sm">Phone: +880 1XXXXXXXXX</p>
+                <p class="text-sm">Location: Bangladesh</p>
+            </div>
+
+        </div>
+
+        <div class="border-t border-blue-400 mt-8 pt-4 text-center text-sm">
+            © 2026 Student Management System. All rights reserved.
+        </div>
+
+    </div>
+</footer>
